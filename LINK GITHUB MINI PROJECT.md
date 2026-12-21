@@ -1,1 +1,1 @@
-LINK GITHUB MINI PROJECT SYAIFUL ANWAR: https://github.com/syaifulanwar1620/Modul-machine-learning-pertemuan-1-14-Syaiful-Anwar-202343500256
+LINK GITHUB MINI PROJECT SYAIFUL ANWAR: https://github.com/syaifulanwar1620/Mini_Project_Syaiful_Anwar/blob/main/LINK%20STREAMLIT%20APP.md
